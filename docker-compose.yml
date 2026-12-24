@@ -1,0 +1,28 @@
+services:
+  db:
+    image: postgres:16
+    container_name: smart-learning-db
+    restart: always
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: learning123
+      POSTGRES_DB: smart_learning_platform
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+  web:
+    build: .
+    container_name: smart-learning-api
+    restart: always
+    ports:
+      - "8000:8000"
+    environment:
+      DATABASE_URL: postgresql+psycopg://postgres:learning123@db:5432/smart_learning_platform
+      JWT_SECRET_KEY: change-this-to-a-random-secret-key-at-least-32-characters
+    depends_on:
+      - db
+
+volumes:
+  postgres_data:
