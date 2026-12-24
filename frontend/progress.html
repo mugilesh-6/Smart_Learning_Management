@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Learning — SmartLearn</title>
+  <link rel="icon" href="assets/icons/smartlearn-mark.svg" type="image/svg+xml">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"><link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet"><link href="css/dashboard.css" rel="stylesheet"><link href="css/responsive.css" rel="stylesheet">
+</head>
+<body data-page="progress"><main class="app-main"><div class="app-content">
+  <div class="page-heading"><div class="eyebrow">Every step matters</div><h1>My learning</h1><p class="muted mb-0">Your courses, progress, and assessment milestones.</p></div>
+  <div class="row g-3 mb-4"><div class="col-6 col-xl-3"><div class="surface stat-card"><span class="icon-square icon-blue"><i class="bi bi-journal-bookmark"></i></span><div><div class="stat-value" id="progress-enrolled">—</div><div class="stat-label">Active courses</div></div></div></div><div class="col-6 col-xl-3"><div class="surface stat-card"><span class="icon-square icon-green"><i class="bi bi-check2-circle"></i></span><div><div class="stat-value" id="progress-completed">—</div><div class="stat-label">Completed</div></div></div></div><div class="col-6 col-xl-3"><div class="surface stat-card"><span class="icon-square icon-purple"><i class="bi bi-clock-history"></i></span><div><div class="stat-value" id="progress-hours">—</div><div class="stat-label">Hours in your plan</div></div></div></div><div class="col-6 col-xl-3"><div class="surface stat-card"><span class="icon-square icon-orange"><i class="bi bi-award"></i></span><div><div class="stat-value" id="progress-average">—</div><div class="stat-label">Assessment average</div></div></div></div></div>
+  <div class="row g-4 mb-4"><div class="col-lg-7"><section class="surface p-4 h-100"><div class="card-heading"><div><h2>Course progress</h2><div class="small muted">How far you’ve come on each course</div></div><a class="btn btn-soft btn-sm" href="courses.html">Find a course</a></div><div id="enrollment-list"><div class="empty-state">Loading your courses…</div></div></section></div><div class="col-lg-5"><section class="surface p-4 h-100"><div class="card-heading"><div><h2>Learning momentum</h2><div class="small muted">Completion across enrolled courses</div></div></div><div class="chart-wrap"><canvas id="progress-chart" aria-label="Course completion chart"></canvas></div></section></div></div>
+  <section class="surface p-4"><div class="card-heading"><div><h2>Assessment results</h2><div class="small muted">Your recent scores and achievements</div></div><span class="badge badge-soft rounded-pill" id="assessment-total">— attempts</span></div><div class="table-responsive"><table class="table align-middle mb-0"><thead><tr><th>Assessment</th><th>Course</th><th>Score</th><th>Result</th><th>Date</th></tr></thead><tbody id="assessment-table"></tbody></table></div></section>
+</div></main>
+<div class="toast-container position-fixed bottom-0 end-0 p-3" id="toast-container"></div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script><script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script><script src="js/mock-data.js"></script><script src="js/app.js"></script><script src="js/progress.js"></script>
+</body></html>

@@ -1,0 +1,10 @@
+.welcome-panel { background: linear-gradient(110deg, #1d4ed8, #4338ca); border-radius: 18px; color: #fff; overflow: hidden; padding: 1.65rem 1.8rem; position: relative; }
+.welcome-panel:after { border: 1px solid rgba(255,255,255,.12); border-radius: 50%; content: ""; height: 250px; position: absolute; right: 5%; top: -140px; width: 250px; }
+.welcome-panel > * { position: relative; z-index: 1; }
+.welcome-panel .welcome-meta { color: rgba(255,255,255,.78); }
+.focus-card { background: #f8fbff; border: 1px solid #e5efff; border-radius: 13px; padding: 1rem; }
+.course-list-item { align-items: center; display: flex; gap: .9rem; padding: .9rem 0; }
+.course-list-item + .course-list-item { border-top: 1px solid var(--sl-line); }
+.comparison-track { background: #edf1f7; border-radius: 99px; height: 10px; overflow: hidden; }
+.comparison-track > span { background: #22c55e; border-radius: inherit; display: block; height: 100%; }
+.comparison-track > span.gap { background: #f59e0b; }
